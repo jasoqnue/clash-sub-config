@@ -12,23 +12,9 @@ proxies:
   cipher: aes-256-gcm
   password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
   udp: true
-- name: 日本01
-  server: i.5.5.h.e.u.a.9.6.jp01-ae5.entry.v51124-3a.qpon
-  port: 474
-  type: ss
-  cipher: aes-256-gcm
-  password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
-  udp: true
 - name: 香港02
   server: a.6.n.c.r.t.2.9.6.hk02-ae5.entry.v51124-3a.qpon
   port: 14561
-  type: ss
-  cipher: aes-256-gcm
-  password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
-  udp: true
-- name: 日本02
-  server: i.6.e.3.e.y.2.9.6.jp02-ae5.entry.v51124-3a.qpon
-  port: 484
   type: ss
   cipher: aes-256-gcm
   password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
@@ -40,23 +26,9 @@ proxies:
   cipher: aes-256-gcm
   password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
   udp: true
-- name: 日本03
-  server: o.p.8.c.r.t.6.9.6.jp03-ae5.entry.v51124-3a.qpon
-  port: 489
-  type: ss
-  cipher: aes-256-gcm
-  password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
-  udp: true
 - name: 香港04
   server: o.6.8.c.r.y.a.9.6.hk04-ae5.entry.v51124-3a.qpon
   port: 805
-  type: ss
-  cipher: aes-256-gcm
-  password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
-  udp: true
-- name: 日本04
-  server: o.p.e.h.d.y.6.9.6.jp04-ae5.entry.v51124-3a.qpon
-  port: 494
   type: ss
   cipher: aes-256-gcm
   password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
@@ -68,32 +40,12 @@ proxies:
   cipher: aes-256-gcm
   password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
   udp: true
-- name: 日本05
-  server: is5cru2.g03.jp05-vm5.entry.rtysjur.quest
-  port: 64656
-  type: vmess
-  uuid: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
-  alterId: 1
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  udp: true
 - name: 香港06
   server: a.5.5.h.r.t.6.9.6.hk06-ae5.entry.v51124-3a.qpon
   port: 1414
   type: ss
   cipher: aes-256-gcm
   password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
-  udp: true
-- name: 日本06
-  server: h55hru6.g03.jp06-vm5.entry.rtysjur.quest
-  port: 664
-  type: vmess
-  uuid: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
-  alterId: 1
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
   udp: true
 - name: 香港07
   server: i.6.n.3.d.u.6.9.6.hk07-ae5.entry.v51124-3a.qpon
@@ -102,23 +54,9 @@ proxies:
   cipher: aes-256-gcm
   password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
   udp: true
-- name: 日本07
-  server: a.p.5.h.e.u.6.9.6.jp07-ae5.entry.v51124-3a.qpon
-  port: 14006
-  type: ss
-  cipher: aes-256-gcm
-  password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
-  udp: true
 - name: 香港08
   server: i.p.5.3.r.t.a.9.6.hk08-ae5.entry.v51124-3a.qpon
   port: 18644
-  type: ss
-  cipher: aes-256-gcm
-  password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
-  udp: true
-- name: 日本08
-  server: h.6.n.c.e.u.6.9.6.jp08-ae5.entry.v51124-3a.qpon
-  port: 12544
   type: ss
   cipher: aes-256-gcm
   password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
@@ -132,13 +70,6 @@ proxies:
   cipher: auto
   tls: false
   skip-cert-verify: false
-  udp: true
-- name: 日本09
-  server: i.s.5.h.e.t.n.9.6.jp09-ae5.entry.v51124-3a.qpon
-  port: 11159
-  type: ss
-  cipher: aes-256-gcm
-  password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
   udp: true
 - name: 香港10
   server: a.s.n.c.e.u.a.9.6.hk10-vm5.entry.v51124-3a.qpon
@@ -155,13 +86,6 @@ proxies:
     headers:
       Host: speedtest-bgp-01-10.entry-0.chinasnow.net
   udp: true
-- name: 日本10
-  server: i.p.5.c.d.y.6.9.6.jp10-ae5.entry.v51124-3a.qpon
-  port: 16525
-  type: ss
-  cipher: aes-256-gcm
-  password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
-  udp: true
 - name: 香港11
   server: h.5.e.3.r.t.6.9.6.hk11-vm5.entry.v51124-3a.qpon
   port: 576
@@ -176,6 +100,89 @@ proxies:
     path: /tutorial/iphone13.m3u8
     headers:
       Host: speedtest-bgp-01-11.entry-0.chinasnow.net
+  udp: true
+- name: 台湾01
+  server: i.6.8.c.d.t.2.9.6.tw01-ae5.entry.v51124-3a.qpon
+  port: 20006
+  type: ss
+  cipher: aes-256-gcm
+  password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
+  udp: true
+- name: 日本01
+  server: i.5.5.h.e.u.a.9.6.jp01-ae5.entry.v51124-3a.qpon
+  port: 474
+  type: ss
+  cipher: aes-256-gcm
+  password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
+  udp: true
+- name: 日本02
+  server: i.6.e.3.e.y.2.9.6.jp02-ae5.entry.v51124-3a.qpon
+  port: 484
+  type: ss
+  cipher: aes-256-gcm
+  password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
+  udp: true
+- name: 日本03
+  server: o.p.8.c.r.t.6.9.6.jp03-ae5.entry.v51124-3a.qpon
+  port: 489
+  type: ss
+  cipher: aes-256-gcm
+  password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
+  udp: true
+- name: 日本04
+  server: o.p.e.h.d.y.6.9.6.jp04-ae5.entry.v51124-3a.qpon
+  port: 494
+  type: ss
+  cipher: aes-256-gcm
+  password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
+  udp: true
+- name: 日本05
+  server: is5cru2.g03.jp05-vm5.entry.rtysjur.quest
+  port: 64656
+  type: vmess
+  uuid: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
+  alterId: 1
+  cipher: auto
+  tls: false
+  skip-cert-verify: false
+  udp: true
+- name: 日本06
+  server: h55hru6.g03.jp06-vm5.entry.rtysjur.quest
+  port: 664
+  type: vmess
+  uuid: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
+  alterId: 1
+  cipher: auto
+  tls: false
+  skip-cert-verify: false
+  udp: true
+- name: 日本07
+  server: a.p.5.h.e.u.6.9.6.jp07-ae5.entry.v51124-3a.qpon
+  port: 14006
+  type: ss
+  cipher: aes-256-gcm
+  password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
+  udp: true
+- name: 日本08
+  server: h.6.n.c.e.u.6.9.6.jp08-ae5.entry.v51124-3a.qpon
+  port: 12544
+  type: ss
+  cipher: aes-256-gcm
+  password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
+  udp: true
+- name: 日本09
+  server: i.s.5.h.e.t.n.9.6.jp09-ae5.entry.v51124-3a.qpon
+  port: 11159
+  type: ss
+  cipher: aes-256-gcm
+  password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
+  udp: true
+- name: 日本10
+  server: i.p.5.c.d.y.6.9.6.jp10-ae5.entry.v51124-3a.qpon
+  port: 16525
+  type: ss
+  cipher: aes-256-gcm
+  password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
   udp: true
 - name: 日本11
   server: h.p.5.3.e.y.2.9.6.jp11-ae5.entry.v51124-3a.qpon
@@ -205,9 +212,9 @@ proxies:
   cipher: aes-256-gcm
   password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
   udp: true
-- name: 台湾01
-  server: i.6.8.c.d.t.2.9.6.tw01-ae5.entry.v51124-3a.qpon
-  port: 20006
+- name: 韩国01
+  server: o.p.8.3.d.u.6.9.6.kr01-ae5.entry.v51124-3a.qpon
+  port: 20041
   type: ss
   cipher: aes-256-gcm
   password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
@@ -226,9 +233,30 @@ proxies:
   cipher: aes-256-gcm
   password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
   udp: true
+- name: 加拿大01
+  server: i.5.n.c.e.u.a.9.6.ca01-ae5.entry.v51124-3a.qpon
+  port: 20056
+  type: ss
+  cipher: aes-256-gcm
+  password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
+  udp: true
 - name: 英国01
   server: h.p.n.h.d.u.a.9.6.gb01-ae5.entry.v51124-3a.qpon
   port: 20021
+  type: ss
+  cipher: aes-256-gcm
+  password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
+  udp: true
+- name: 德国01
+  server: i.5.8.h.d.t.6.9.6.de01-ae5.entry.v51124-3a.qpon
+  port: 20051
+  type: ss
+  cipher: aes-256-gcm
+  password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
+  udp: true
+- name: 土耳其01
+  server: o.p.n.c.r.y.n.9.6.tr01-ae5.entry.v51124-3a.qpon
+  port: 20036
   type: ss
   cipher: aes-256-gcm
   password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
@@ -247,37 +275,9 @@ proxies:
   cipher: aes-256-gcm
   password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
   udp: true
-- name: 土耳其01
-  server: o.p.n.c.r.y.n.9.6.tr01-ae5.entry.v51124-3a.qpon
-  port: 20036
-  type: ss
-  cipher: aes-256-gcm
-  password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
-  udp: true
-- name: 韩国01
-  server: o.p.8.3.d.u.6.9.6.kr01-ae5.entry.v51124-3a.qpon
-  port: 20041
-  type: ss
-  cipher: aes-256-gcm
-  password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
-  udp: true
 - name: 印度01
   server: i.p.n.h.r.u.n.9.6.in01-ae5.entry.v51124-3a.qpon
   port: 20046
-  type: ss
-  cipher: aes-256-gcm
-  password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
-  udp: true
-- name: 德国01
-  server: i.5.8.h.d.t.6.9.6.de01-ae5.entry.v51124-3a.qpon
-  port: 20051
-  type: ss
-  cipher: aes-256-gcm
-  password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
-  udp: true
-- name: 加拿大01
-  server: i.5.n.c.e.u.a.9.6.ca01-ae5.entry.v51124-3a.qpon
-  port: 20056
   type: ss
   cipher: aes-256-gcm
   password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
@@ -308,41 +308,41 @@ proxy-groups:
   type: select
   proxies:
   - 香港01
-  - 日本01
   - 香港02
-  - 日本02
   - 香港03
-  - 日本03
   - 香港04
-  - 日本04
   - 香港05
-  - 日本05
   - 香港06
-  - 日本06
   - 香港07
-  - 日本07
   - 香港08
-  - 日本08
   - 香港09
-  - 日本09
   - 香港10
-  - 日本10
   - 香港11
+  - 台湾01
+  - 日本01
+  - 日本02
+  - 日本03
+  - 日本04
+  - 日本05
+  - 日本06
+  - 日本07
+  - 日本08
+  - 日本09
+  - 日本10
   - 日本11
   - 新加坡01
   - 新加坡02
   - 新加坡03
-  - 台湾01
+  - 韩国01
   - 美国01
   - 美国02
+  - 加拿大01
   - 英国01
+  - 德国01
+  - 土耳其01
   - 阿根廷01
   - 俄罗斯01
-  - 土耳其01
-  - 韩国01
   - 印度01
-  - 德国01
-  - 加拿大01
   - 澳大利亚01
   - 法国01
   - 乌克兰01
