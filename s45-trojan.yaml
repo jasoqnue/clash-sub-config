@@ -29,130 +29,10 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: i1.hdslb.com
-- name: 日本05
-  type: trojan
-  server: 2xp.fireduocc.com
-  port: 22504
-  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
-  udp: true
-  skip-cert-verify: true
-  sni: i1.hdslb.com
-- name: 日本06
-  type: trojan
-  server: 2xp.fireduocc.com
-  port: 22505
-  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
-  udp: true
-  skip-cert-verify: true
-  sni: i1.hdslb.com
-- name: 日本07
-  type: trojan
-  server: 2xp.fireduocc.com
-  port: 22506
-  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
-  udp: true
-  skip-cert-verify: true
-  sni: i1.hdslb.com
-- name: 台湾06
-  type: trojan
-  server: 2xp.fireduocc.com
-  port: 22507
-  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
-  udp: true
-  skip-cert-verify: true
-  sni: i1.hdslb.com
-- name: 台湾07
-  type: trojan
-  server: 2xp.fireduocc.com
-  port: 22508
-  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
-  udp: true
-  skip-cert-verify: true
-  sni: i1.hdslb.com
-- name: 台湾08
-  type: trojan
-  server: 2xp.fireduocc.com
-  port: 22509
-  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
-  udp: true
-  skip-cert-verify: true
-  sni: i1.hdslb.com
-- name: 新加坡05
-  type: trojan
-  server: 2xp.fireduocc.com
-  port: 22510
-  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
-  udp: true
-  skip-cert-verify: true
-  sni: i1.hdslb.com
-- name: 新加坡06
-  type: trojan
-  server: 2xp.fireduocc.com
-  port: 22511
-  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
-  udp: true
-  skip-cert-verify: true
-  sni: i1.hdslb.com
-- name: 新加坡07
-  type: trojan
-  server: 2xp.fireduocc.com
-  port: 22512
-  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
-  udp: true
-  skip-cert-verify: true
-  sni: i1.hdslb.com
-- name: 美国04
-  type: trojan
-  server: 2xp.fireduocc.com
-  port: 22513
-  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
-  udp: true
-  skip-cert-verify: true
-  sni: i1.hdslb.com
-- name: 美国05
-  type: trojan
-  server: 2xp.fireduocc.com
-  port: 22514
-  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
-  udp: true
-  skip-cert-verify: true
-  sni: i1.hdslb.com
-- name: 美国06
-  type: trojan
-  server: 2xp.fireduocc.com
-  port: 22515
-  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
-  udp: true
-  skip-cert-verify: true
-  sni: i1.hdslb.com
 - name: 香港11
   type: trojan
   server: iepl.fireduocc.com
   port: 23501
-  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
-  udp: true
-  skip-cert-verify: true
-  sni: i1.hdslb.com
-- name: 台湾09
-  type: trojan
-  server: iepl.fireduocc.com
-  port: 23502
-  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
-  udp: true
-  skip-cert-verify: true
-  sni: i1.hdslb.com
-- name: 新加坡08
-  type: trojan
-  server: iepl.fireduocc.com
-  port: 23503
-  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
-  udp: true
-  skip-cert-verify: true
-  sni: i1.hdslb.com
-- name: 日本08
-  type: trojan
-  server: iepl.fireduocc.com
-  port: 23504
   password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
   udp: true
   skip-cert-verify: true
@@ -205,30 +85,38 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: v1-dy.ixigua.com
-- name: 日本09
+- name: 台湾06
   type: trojan
-  server: vss.fireduocc.com
-  port: 13493
+  server: 2xp.fireduocc.com
+  port: 22507
   password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
   udp: true
   skip-cert-verify: true
-  sni: v1-dy.ixigua.com
-- name: 日本10
+  sni: i1.hdslb.com
+- name: 台湾07
   type: trojan
-  server: vss.fireduocc.com
-  port: 21494
+  server: 2xp.fireduocc.com
+  port: 22508
   password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
   udp: true
   skip-cert-verify: true
-  sni: v1-dy.ixigua.com
-- name: 日本11
+  sni: i1.hdslb.com
+- name: 台湾08
   type: trojan
-  server: vss.fireduocc.com
-  port: 32441
+  server: 2xp.fireduocc.com
+  port: 22509
   password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
   udp: true
   skip-cert-verify: true
-  sni: v1-dy.ixigua.com
+  sni: i1.hdslb.com
+- name: 台湾09
+  type: trojan
+  server: iepl.fireduocc.com
+  port: 23502
+  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
+  udp: true
+  skip-cert-verify: true
+  sni: i1.hdslb.com
 - name: 台湾10
   type: trojan
   server: vss.fireduocc.com
@@ -261,6 +149,94 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: v1-dy.ixigua.com
+- name: 日本05
+  type: trojan
+  server: 2xp.fireduocc.com
+  port: 22504
+  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
+  udp: true
+  skip-cert-verify: true
+  sni: i1.hdslb.com
+- name: 日本06
+  type: trojan
+  server: 2xp.fireduocc.com
+  port: 22505
+  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
+  udp: true
+  skip-cert-verify: true
+  sni: i1.hdslb.com
+- name: 日本07
+  type: trojan
+  server: 2xp.fireduocc.com
+  port: 22506
+  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
+  udp: true
+  skip-cert-verify: true
+  sni: i1.hdslb.com
+- name: 日本08
+  type: trojan
+  server: iepl.fireduocc.com
+  port: 23504
+  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
+  udp: true
+  skip-cert-verify: true
+  sni: i1.hdslb.com
+- name: 日本09
+  type: trojan
+  server: vss.fireduocc.com
+  port: 13493
+  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
+  udp: true
+  skip-cert-verify: true
+  sni: v1-dy.ixigua.com
+- name: 日本10
+  type: trojan
+  server: vss.fireduocc.com
+  port: 21494
+  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
+  udp: true
+  skip-cert-verify: true
+  sni: v1-dy.ixigua.com
+- name: 日本11
+  type: trojan
+  server: vss.fireduocc.com
+  port: 32441
+  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
+  udp: true
+  skip-cert-verify: true
+  sni: v1-dy.ixigua.com
+- name: 新加坡05
+  type: trojan
+  server: 2xp.fireduocc.com
+  port: 22510
+  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
+  udp: true
+  skip-cert-verify: true
+  sni: i1.hdslb.com
+- name: 新加坡06
+  type: trojan
+  server: 2xp.fireduocc.com
+  port: 22511
+  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
+  udp: true
+  skip-cert-verify: true
+  sni: i1.hdslb.com
+- name: 新加坡07
+  type: trojan
+  server: 2xp.fireduocc.com
+  port: 22512
+  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
+  udp: true
+  skip-cert-verify: true
+  sni: i1.hdslb.com
+- name: 新加坡08
+  type: trojan
+  server: iepl.fireduocc.com
+  port: 23503
+  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
+  udp: true
+  skip-cert-verify: true
+  sni: i1.hdslb.com
 - name: 新加坡09
   type: trojan
   server: vd.fireduocc.com
@@ -277,6 +253,38 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: v1-dy.ixigua.com
+- name: 韩国02
+  type: trojan
+  server: vss.fireduocc.com
+  port: 15345
+  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
+  udp: true
+  skip-cert-verify: true
+  sni: v1-dy.ixigua.com
+- name: 美国04
+  type: trojan
+  server: 2xp.fireduocc.com
+  port: 22513
+  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
+  udp: true
+  skip-cert-verify: true
+  sni: i1.hdslb.com
+- name: 美国05
+  type: trojan
+  server: 2xp.fireduocc.com
+  port: 22514
+  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
+  udp: true
+  skip-cert-verify: true
+  sni: i1.hdslb.com
+- name: 美国06
+  type: trojan
+  server: 2xp.fireduocc.com
+  port: 22515
+  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
+  udp: true
+  skip-cert-verify: true
+  sni: i1.hdslb.com
 - name: 美国07
   type: trojan
   server: vss.fireduocc.com
@@ -301,14 +309,6 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: v1-dy.ixigua.com
-- name: 韩国02
-  type: trojan
-  server: vss.fireduocc.com
-  port: 15345
-  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
-  udp: true
-  skip-cert-verify: true
-  sni: v1-dy.ixigua.com
 - name: 阿根廷02
   type: trojan
   server: vss.fireduocc.com
@@ -324,41 +324,41 @@ proxy-groups:
   - 香港08
   - 香港09
   - 香港10
-  - 日本05
-  - 日本06
-  - 日本07
-  - 台湾06
-  - 台湾07
-  - 台湾08
-  - 新加坡05
-  - 新加坡06
-  - 新加坡07
-  - 美国04
-  - 美国05
-  - 美国06
   - 香港11
-  - 台湾09
-  - 新加坡08
-  - 日本08
   - 香港12
   - 香港13
   - 香港14
   - 香港15
   - 香港16
   - 香港17
-  - 日本09
-  - 日本10
-  - 日本11
+  - 台湾06
+  - 台湾07
+  - 台湾08
+  - 台湾09
   - 台湾10
   - 台湾11
   - 台湾12
   - 台湾13
+  - 日本05
+  - 日本06
+  - 日本07
+  - 日本08
+  - 日本09
+  - 日本10
+  - 日本11
+  - 新加坡05
+  - 新加坡06
+  - 新加坡07
+  - 新加坡08
   - 新加坡09
   - 新加坡10
+  - 韩国02
+  - 美国04
+  - 美国05
+  - 美国06
   - 美国07
   - 美国08
   - 美国09
-  - 韩国02
   - 阿根廷02
   - DIRECT
 rules:
