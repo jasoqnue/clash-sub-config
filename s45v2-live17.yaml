@@ -1,0 +1,174 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+unified-delay: true
+tcp-concurrent: true
+proxies:
+- name: 香港01
+  type: trojan
+  server: 2xp.fireduocc.com
+  port: 22501
+  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
+  udp: true
+  skip-cert-verify: true
+  sni: i1.hdslb.com
+- name: 香港02
+  type: trojan
+  server: 2xp.fireduocc.com
+  port: 22502
+  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
+  udp: true
+  skip-cert-verify: true
+  sni: i1.hdslb.com
+- name: 香港03
+  type: trojan
+  server: 2xp.fireduocc.com
+  port: 22503
+  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
+  udp: true
+  skip-cert-verify: true
+  sni: i1.hdslb.com
+- name: 香港04
+  type: trojan
+  server: 2xp.fireduocc.com
+  port: 24572
+  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
+  udp: true
+  skip-cert-verify: true
+  sni: v1-dy.ixigua.com
+- name: 台湾01
+  type: trojan
+  server: 2xp.fireduocc.com
+  port: 22507
+  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
+  udp: true
+  skip-cert-verify: true
+  sni: i1.hdslb.com
+- name: 台湾02
+  type: trojan
+  server: 2xp.fireduocc.com
+  port: 22508
+  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
+  udp: true
+  skip-cert-verify: true
+  sni: i1.hdslb.com
+- name: 台湾03
+  type: trojan
+  server: 2xp.fireduocc.com
+  port: 22509
+  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
+  udp: true
+  skip-cert-verify: true
+  sni: i1.hdslb.com
+- name: 台湾04
+  type: trojan
+  server: 2xp.fireduocc.com
+  port: 47203
+  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
+  udp: true
+  skip-cert-verify: true
+  sni: v1-dy.ixigua.com
+- name: 日本01
+  type: trojan
+  server: 2xp.fireduocc.com
+  port: 22504
+  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
+  udp: true
+  skip-cert-verify: true
+  sni: i1.hdslb.com
+- name: 日本02
+  type: trojan
+  server: 2xp.fireduocc.com
+  port: 22505
+  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
+  udp: true
+  skip-cert-verify: true
+  sni: i1.hdslb.com
+- name: 日本03
+  type: trojan
+  server: 2xp.fireduocc.com
+  port: 22506
+  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
+  udp: true
+  skip-cert-verify: true
+  sni: i1.hdslb.com
+- name: 新加坡01
+  type: trojan
+  server: 2xp.fireduocc.com
+  port: 22510
+  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
+  udp: true
+  skip-cert-verify: true
+  sni: i1.hdslb.com
+- name: 新加坡02
+  type: trojan
+  server: 2xp.fireduocc.com
+  port: 22511
+  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
+  udp: true
+  skip-cert-verify: true
+  sni: i1.hdslb.com
+- name: 新加坡03
+  type: trojan
+  server: 2xp.fireduocc.com
+  port: 22512
+  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
+  udp: true
+  skip-cert-verify: true
+  sni: i1.hdslb.com
+- name: 美国01
+  type: trojan
+  server: 2xp.fireduocc.com
+  port: 22513
+  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
+  udp: true
+  skip-cert-verify: true
+  sni: i1.hdslb.com
+- name: 美国02
+  type: trojan
+  server: 2xp.fireduocc.com
+  port: 22514
+  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
+  udp: true
+  skip-cert-verify: true
+  sni: i1.hdslb.com
+- name: 美国03
+  type: trojan
+  server: 2xp.fireduocc.com
+  port: 22515
+  password: 6ca3a86c-90cd-4f9f-8fcc-1ad8c4394b73
+  udp: true
+  skip-cert-verify: true
+  sni: i1.hdslb.com
+proxy-groups:
+- name: 🚀 节点选择
+  type: select
+  proxies:
+  - 香港01
+  - 香港02
+  - 香港03
+  - 香港04
+  - 台湾01
+  - 台湾02
+  - 台湾03
+  - 台湾04
+  - 日本01
+  - 日本02
+  - 日本03
+  - 新加坡01
+  - 新加坡02
+  - 新加坡03
+  - 美国01
+  - 美国02
+  - 美国03
+  - DIRECT
+rules:
+- DOMAIN-SUFFIX,local,DIRECT
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- IP-CIDR,100.64.0.0/10,DIRECT,no-resolve
+- GEOIP,CN,DIRECT
+- MATCH,🚀 节点选择
