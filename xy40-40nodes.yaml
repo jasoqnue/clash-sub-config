@@ -85,7 +85,7 @@ dns:
   - +.msftconnecttest.com
   use-system-hosts: false
 proxy-groups:
-- name: 顺畅网络
+- name: 🚀 节点选择
   type: select
   proxies:
   - 自动选择
@@ -168,9 +168,9 @@ proxy-groups:
   timeout: 8000
 rules:
 - DOMAIN,ht.shunc.xyz,DIRECT
-- DOMAIN,services.googleapis.cn,顺畅网络
-- DOMAIN-SUFFIX,googleapis.cn,顺畅网络
-- DOMAIN,xn--ngstr-lra8j.com,顺畅网络
+- DOMAIN,services.googleapis.cn,🚀 节点选择
+- DOMAIN-SUFFIX,googleapis.cn,🚀 节点选择
+- DOMAIN,xn--ngstr-lra8j.com,🚀 节点选择
 - DOMAIN-KEYWORD,admarvel,REJECT
 - DOMAIN-KEYWORD,admaster,REJECT
 - DOMAIN-KEYWORD,adsage,REJECT
@@ -205,9 +205,9 @@ rules:
 - IP-CIDR6,::1/128,DIRECT,no-resolve
 - IP-CIDR6,fc00::/7,DIRECT,no-resolve
 - IP-CIDR6,fe80::/10,DIRECT,no-resolve
-- DOMAIN-SUFFIX,apps.apple.com,顺畅网络
-- DOMAIN-SUFFIX,itunes.apple.com,顺畅网络
-- DOMAIN-SUFFIX,blobstore.apple.com,顺畅网络
+- DOMAIN-SUFFIX,apps.apple.com,🚀 节点选择
+- DOMAIN-SUFFIX,itunes.apple.com,🚀 节点选择
+- DOMAIN-SUFFIX,blobstore.apple.com,🚀 节点选择
 - DOMAIN,safebrowsing.urlsec.qq.com,DIRECT
 - DOMAIN-SUFFIX,apple.com,DIRECT
 - DOMAIN-SUFFIX,apple-cloudkit.com,DIRECT
@@ -298,66 +298,66 @@ rules:
 - DOMAIN-SUFFIX,msn.com,DIRECT
 - DOMAIN-SUFFIX,cn,DIRECT
 - DOMAIN-KEYWORD,-cn,DIRECT
-- DOMAIN-KEYWORD,google,顺畅网络
-- DOMAIN-KEYWORD,gmail,顺畅网络
-- DOMAIN-KEYWORD,youtube,顺畅网络
-- DOMAIN-KEYWORD,facebook,顺畅网络
-- DOMAIN-KEYWORD,twitter,顺畅网络
-- DOMAIN-KEYWORD,instagram,顺畅网络
-- DOMAIN-KEYWORD,whatsapp,顺畅网络
-- DOMAIN-KEYWORD,telegram,顺畅网络
-- DOMAIN-KEYWORD,github,顺畅网络
-- DOMAIN-KEYWORD,blogspot,顺畅网络
-- DOMAIN-KEYWORD,dropbox,顺畅网络
-- DOMAIN-KEYWORD,wikipedia,顺畅网络
-- DOMAIN-KEYWORD,pinterest,顺畅网络
-- DOMAIN-KEYWORD,discord,顺畅网络
-- DOMAIN-KEYWORD,openai,顺畅网络
-- DOMAIN-KEYWORD,anthropic,顺畅网络
-- DOMAIN-KEYWORD,netflix,顺畅网络
-- DOMAIN-KEYWORD,spotify,顺畅网络
-- DOMAIN-KEYWORD,amazon,顺畅网络
-- DOMAIN-SUFFIX,t.co,顺畅网络
-- DOMAIN-SUFFIX,x.com,顺畅网络
-- DOMAIN-SUFFIX,twimg.com,顺畅网络
-- DOMAIN-SUFFIX,fb.me,顺畅网络
-- DOMAIN-SUFFIX,fbcdn.net,顺畅网络
-- DOMAIN-SUFFIX,youtu.be,顺畅网络
-- DOMAIN-SUFFIX,ytimg.com,顺畅网络
-- DOMAIN-SUFFIX,gstatic.com,顺畅网络
-- DOMAIN-SUFFIX,ggpht.com,顺畅网络
-- DOMAIN-SUFFIX,googlevideo.com,顺畅网络
-- DOMAIN-SUFFIX,v2ex.com,顺畅网络
-- DOMAIN-SUFFIX,medium.com,顺畅网络
-- DOMAIN-SUFFIX,reddit.com,顺畅网络
-- DOMAIN-SUFFIX,redd.it,顺畅网络
-- DOMAIN-SUFFIX,imgur.com,顺畅网络
-- DOMAIN-SUFFIX,pixiv.net,顺畅网络
-- DOMAIN-SUFFIX,nytimes.com,顺畅网络
-- DOMAIN-SUFFIX,nyt.com,顺畅网络
-- DOMAIN-SUFFIX,bbc.com,顺畅网络
-- DOMAIN-SUFFIX,bbc.co.uk,顺畅网络
-- DOMAIN-SUFFIX,steamcommunity.com,顺畅网络
-- DOMAIN-SUFFIX,twitch.tv,顺畅网络
-- DOMAIN-SUFFIX,vimeo.com,顺畅网络
-- DOMAIN-SUFFIX,tumblr.com,顺畅网络
-- DOMAIN-SUFFIX,linkedin.com,顺畅网络
-- DOMAIN-SUFFIX,licdn.com,顺畅网络
-- DOMAIN-SUFFIX,mega.nz,顺畅网络
-- DOMAIN-SUFFIX,archive.org,顺畅网络
-- DOMAIN-SUFFIX,wikimedia.org,顺畅网络
-- DOMAIN-SUFFIX,soundcloud.com,顺畅网络
-- IP-CIDR,91.108.4.0/22,顺畅网络,no-resolve
-- IP-CIDR,91.108.8.0/21,顺畅网络,no-resolve
-- IP-CIDR,91.108.12.0/22,顺畅网络,no-resolve
-- IP-CIDR,91.108.16.0/22,顺畅网络,no-resolve
-- IP-CIDR,91.108.56.0/22,顺畅网络,no-resolve
-- IP-CIDR,149.154.160.0/20,顺畅网络,no-resolve
-- IP-CIDR6,2001:67c:4e8::/48,顺畅网络,no-resolve
-- IP-CIDR6,2001:b28:f23d::/48,顺畅网络,no-resolve
-- IP-CIDR6,2001:b28:f23f::/48,顺畅网络,no-resolve
+- DOMAIN-KEYWORD,google,🚀 节点选择
+- DOMAIN-KEYWORD,gmail,🚀 节点选择
+- DOMAIN-KEYWORD,youtube,🚀 节点选择
+- DOMAIN-KEYWORD,facebook,🚀 节点选择
+- DOMAIN-KEYWORD,twitter,🚀 节点选择
+- DOMAIN-KEYWORD,instagram,🚀 节点选择
+- DOMAIN-KEYWORD,whatsapp,🚀 节点选择
+- DOMAIN-KEYWORD,telegram,🚀 节点选择
+- DOMAIN-KEYWORD,github,🚀 节点选择
+- DOMAIN-KEYWORD,blogspot,🚀 节点选择
+- DOMAIN-KEYWORD,dropbox,🚀 节点选择
+- DOMAIN-KEYWORD,wikipedia,🚀 节点选择
+- DOMAIN-KEYWORD,pinterest,🚀 节点选择
+- DOMAIN-KEYWORD,discord,🚀 节点选择
+- DOMAIN-KEYWORD,openai,🚀 节点选择
+- DOMAIN-KEYWORD,anthropic,🚀 节点选择
+- DOMAIN-KEYWORD,netflix,🚀 节点选择
+- DOMAIN-KEYWORD,spotify,🚀 节点选择
+- DOMAIN-KEYWORD,amazon,🚀 节点选择
+- DOMAIN-SUFFIX,t.co,🚀 节点选择
+- DOMAIN-SUFFIX,x.com,🚀 节点选择
+- DOMAIN-SUFFIX,twimg.com,🚀 节点选择
+- DOMAIN-SUFFIX,fb.me,🚀 节点选择
+- DOMAIN-SUFFIX,fbcdn.net,🚀 节点选择
+- DOMAIN-SUFFIX,youtu.be,🚀 节点选择
+- DOMAIN-SUFFIX,ytimg.com,🚀 节点选择
+- DOMAIN-SUFFIX,gstatic.com,🚀 节点选择
+- DOMAIN-SUFFIX,ggpht.com,🚀 节点选择
+- DOMAIN-SUFFIX,googlevideo.com,🚀 节点选择
+- DOMAIN-SUFFIX,v2ex.com,🚀 节点选择
+- DOMAIN-SUFFIX,medium.com,🚀 节点选择
+- DOMAIN-SUFFIX,reddit.com,🚀 节点选择
+- DOMAIN-SUFFIX,redd.it,🚀 节点选择
+- DOMAIN-SUFFIX,imgur.com,🚀 节点选择
+- DOMAIN-SUFFIX,pixiv.net,🚀 节点选择
+- DOMAIN-SUFFIX,nytimes.com,🚀 节点选择
+- DOMAIN-SUFFIX,nyt.com,🚀 节点选择
+- DOMAIN-SUFFIX,bbc.com,🚀 节点选择
+- DOMAIN-SUFFIX,bbc.co.uk,🚀 节点选择
+- DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择
+- DOMAIN-SUFFIX,twitch.tv,🚀 节点选择
+- DOMAIN-SUFFIX,vimeo.com,🚀 节点选择
+- DOMAIN-SUFFIX,tumblr.com,🚀 节点选择
+- DOMAIN-SUFFIX,linkedin.com,🚀 节点选择
+- DOMAIN-SUFFIX,licdn.com,🚀 节点选择
+- DOMAIN-SUFFIX,mega.nz,🚀 节点选择
+- DOMAIN-SUFFIX,archive.org,🚀 节点选择
+- DOMAIN-SUFFIX,wikimedia.org,🚀 节点选择
+- DOMAIN-SUFFIX,soundcloud.com,🚀 节点选择
+- IP-CIDR,91.108.4.0/22,🚀 节点选择,no-resolve
+- IP-CIDR,91.108.8.0/21,🚀 节点选择,no-resolve
+- IP-CIDR,91.108.12.0/22,🚀 节点选择,no-resolve
+- IP-CIDR,91.108.16.0/22,🚀 节点选择,no-resolve
+- IP-CIDR,91.108.56.0/22,🚀 节点选择,no-resolve
+- IP-CIDR,149.154.160.0/20,🚀 节点选择,no-resolve
+- IP-CIDR6,2001:67c:4e8::/48,🚀 节点选择,no-resolve
+- IP-CIDR6,2001:b28:f23d::/48,🚀 节点选择,no-resolve
+- IP-CIDR6,2001:b28:f23f::/48,🚀 节点选择,no-resolve
 - GEOIP,CN,DIRECT
-- MATCH,顺畅网络
+- MATCH,🚀 节点选择
 hosts:
   scwlxzpd.jiedddym.com: 154.40.50.241
   dy.shunc.top: 38.246.228.78
